@@ -1,0 +1,16 @@
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+B              B                        B
+B              B                        B
+B     BBBBB   BBBBB   BBBBB   BBBBB   BBB
+B     BB          B       B       B     B
+B     BB          B       B       B     B
+BBB   BBBBBBBBB   BBBBB   BBBBBBBBB   BBB
+B            BB            B            B
+B            BB            B            B
+BBB   BBBB   BBBBBBBBBBBBBBBBBB   BBBBBBB
+B       B             B      BB         B
+B       B             B                 B
+BBBBBBBBB   BBBBB   BBBBBBBBB   BBBBBBBBB
+B           BBBBB       B       B       B
+BE          BBBBB       B              EB
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB

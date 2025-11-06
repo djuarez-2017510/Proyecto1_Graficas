@@ -1,0 +1,15 @@
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+C               C                           C
+C   CCCCC       C   CCCCC   CCCCC   CCCCC   C
+C   C           C       C       C           C
+C   C   CCCCC   CCCCC   C   CCCCC   CCCCC   C
+C       C               C       C           C
+CCCCC   C   CCCCCCCCC   CCCCC   CCCCCCCCC   C
+C       C       CC               C          C
+C   CCCCCCCCC   CC   CCCCCCCCCCCCCCC   CCCCCC
+C           C        CCCCCCC               CC
+C   CCCCC   CCCCC    CCCCCCC   CCCCC     CCCC
+C       C       C               C           C
+CCC     CCCCCCCCC   CCCCC   CCCCCCCCC   CCCCC
+CE             CCCCC       CCCCCCCCC      ECC
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
